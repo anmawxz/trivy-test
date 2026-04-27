@@ -1,0 +1,13 @@
+{
+  "name": "trivy-showcase",
+  "version": "1.0.0",
+  "description": "A deliberately vulnerable app to demonstrate Trivy capabilities",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "4.15.2",
+    "lodash": "4.17.15"
+  }
+}
