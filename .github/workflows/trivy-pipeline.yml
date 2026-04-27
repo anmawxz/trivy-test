@@ -20,8 +20,9 @@ jobs:
           scan-type: 'fs'
           ignore-unfixed: true
           format: 'table'
-          scanners: 'vuln,secret,config'
+          scanners: 'vuln,secret,misconfig'
           severity: 'CRITICAL,HIGH'
+          exit-code: '1'
 
   trivy-image-scan:
     name: Build Image and Run Trivy
@@ -42,3 +43,4 @@ jobs:
           ignore-unfixed: true
           vuln-type: 'os,library'
           severity: 'CRITICAL,HIGH'
+          exit-code: '1'

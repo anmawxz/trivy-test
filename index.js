@@ -3,8 +3,11 @@ const app = express();
 const port = 3000;
 
 // Intentionally hardcoded secret to trigger Trivy's Secret Scanning
-const AWS_ACCESS_KEY_ID = "AKIAIOSFODNN7EXAMPLE";
-const AWS_SECRET_ACCESS_KEY = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY";
+// We use a fake RSA private key pattern which Trivy reliably detects
+const PRIVATE_KEY = `-----BEGIN RSA PRIVATE KEY-----
+MIIEpAIBAAKCAQEA3...fake...key...data...
+-----END RSA PRIVATE KEY-----`;
+
 
 app.get('/', (req, res) => {
   res.send('Trivy Showcase Application is running!');
